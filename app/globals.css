@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fbff;
+  --foreground: #0d1220;
+  --brand-blue: #5db8ff;
+  --brand-indigo: #635bff;
+  --brand-ink: #111827;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(93, 184, 255, 0.16), transparent 32rem),
+    linear-gradient(180deg, #ffffff 0%, var(--background) 56%, #ffffff 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(99, 91, 255, 0.2);
+}
